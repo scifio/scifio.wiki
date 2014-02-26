@@ -84,7 +84,7 @@ Bio-Formats has extensive [contribution documentation](http://www.openmicroscopy
 
 For SCIFIO, it just entails [forking the repository](https://github.com/scifio/scifio/fork), making the changes you want, and [submitting a pull request](https://help.github.com/articles/using-pull-requests).
 
-In either case, ensure that the licensing of your new code matches that of the repository you're contributing. It is also good to strive to maintain the coding format of the source repository - for example, via the [Eclipse templates](https://github.com/scifio/scifio/tree/master/config) provided in SCIFIO.
+In either case, ensure that the licensing of your new code is stylistically similar to the repository you're contributing to. It is also good to strive to maintain the coding format of the source repository - for example, via the [Eclipse templates](https://github.com/scifio/scifio/tree/master/config) provided in SCIFIO.
 
 ###Maintain yourself
 
