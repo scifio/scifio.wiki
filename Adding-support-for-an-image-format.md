@@ -12,7 +12,7 @@ This is likely the most fundamental decision to make, as it will decide the tech
 
 ###SCIFIO
 
-In SCIFIO, image formats are represented by a single [Format](https://github.com/scifio/scifio/blob/master/scifio/src/main/java/io/scif/Format.java) class, with inner component classes implemented as needed.
+In SCIFIO, image formats are represented by a single [Format](https://github.com/scifio/scifio/blob/scifio-0.9.2/scifio/src/main/java/io/scif/Format.java) class, with inner component classes implemented as needed.
 
 A [tutorials project](https://github.com/scifio/scifio-tutorials) was created to familiarize developers with the SCIFIO API. In particular, the [custom format tutorial](https://github.com/scifio/scifio-tutorials/blob/master/core/src/main/java/io/scif/tutorials/core/T3aCustomFormats.java) should be studied. 
 
@@ -31,7 +31,7 @@ Cons:
 
 Bio-Formats is the original java library designed to unify scientific image I/O. It is an excellent library, with a significant established user base. It is currently in use in applications such as Fiji/ImageJ and OMERO.
 
-Formats are represented as [Reader](https://github.com/openmicroscopy/bioformats/blob/develop/components/scifio/src/loci/formats/IFormatReader.java) classes, and potentially [Writers](https://github.com/openmicroscopy/bioformats/blob/develop/components/scifio/src/loci/formats/IFormatWriter.java) (for open formats). Implicit in every Reader is conversion to the [OME metadata model](https://www.openmicroscopy.org/site/support/ome-model/). To develop a new Bio-Formats reader or writer, a good starting point is the [contribution documentation](http://www.openmicroscopy.org/site/support/contributing/), and the [creating a new reader guide](http://www.openmicroscopy.org/site/support/bio-formats5/developers/reader-guide.html).
+Formats are represented as [Reader](https://github.com/openmicroscopy/bioformats/blob/v5.0.0/components/formats-api/src/loci/formats/IFormatReader.java) classes, and potentially [Writers](https://github.com/openmicroscopy/bioformats/blob/v5.0.0/components/formats-api/src/loci/formats/IFormatWriter.java) (for open formats). Implicit in every Reader is conversion to the [OME metadata model](https://www.openmicroscopy.org/site/support/ome-model/). To develop a new Bio-Formats reader or writer, a good starting point is the [contribution documentation](http://www.openmicroscopy.org/site/support/contributing/), and the [creating a new reader guide](http://www.openmicroscopy.org/site/support/bio-formats5/developers/reader-guide.html).
 
 Pros:
 * Stable, well-established API with a large user base.
@@ -41,7 +41,7 @@ Cons:
 * Restricted to OME-XML data model. Not necessarily appropriate for image formats that do not adhere to this model.
 * Restricted to 5-D. OME-XML has a strict XY[ZCT] dimensionality.
 * Requires extra code to register Readers/Writers. Discovery is handled by configuration files. Runtime configuration requires additional static manipulation.
-* Narrower scope. While its implementation ties Bio-Formats to the OME-XMl model, its branding is geared towards microscopy/life sciences. Furthermore, Bio-Formats is designed in lockstep with [OMERO](http://www.openmicroscopy.org/site/products/omero) and thus it may not be the correct choice for developers looking to integrate their formats to a wide variety of products. 
+* Narrower scope. While its implementation ties Bio-Formats to the OME-XMl model, its branding is geared towards microscopy/life sciences. Furthermore, Bio-Formats is designed in lockstep with [OMERO](http://www.openmicroscopy.org/site/products/omero) and thus it may not be the correct choice for developers looking to integrate their formats to a wide variety of software projects. 
 
 ###Application-specific
 
