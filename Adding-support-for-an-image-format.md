@@ -25,7 +25,7 @@ Pros:
 * Pluggable formats. SCIFIO and the SciJava-common framework provide a highly flexible discovery mechanism, making it as simple as possible to get formats into the hands of users. Furthermore, this discovery is universal - if it works in one SCIFIO application, it will work consistently in all SCIFIO applications.
 
 Cons:
-* SCIFIO is still in development. The API may be subject to change until a 1.0.0 release, which may lead to a higher maintenance cost than other options.
+* SCIFIO releases before 1.0.0 may break backwards compatibility. This could lead to a higher maintenance cost compared to other options.
 
 ###Bio-Formats
 
