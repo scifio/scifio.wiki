@@ -66,7 +66,7 @@ Bio-Formats has a similar [permissive core](https://github.com/openmicroscopy/bi
 
 ###Permissive
 
-In SCIFIO and Bio-Formats, the (BSD)[http://opensource.org/licenses/BSD-3-Clause] licenses are used. This is the license choice if you want to freely contribute your code for the benefit of the community.
+In SCIFIO and Bio-Formats, the [BSD](http://opensource.org/licenses/BSD-3-Clause) licenses are used. This is the license choice if you want to freely contribute your code for the benefit of the community.
 
 ###Copyleft
 
