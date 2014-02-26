@@ -14,7 +14,7 @@ This is likely the most fundamental decision to make, as it will decide the tech
 
 In SCIFIO, image formats are represented by a single [Format](https://github.com/scifio/scifio/blob/scifio-0.9.2/scifio/src/main/java/io/scif/Format.java) class, with inner component classes implemented as needed.
 
-A [tutorials project](https://github.com/scifio/scifio-tutorials) was created to familiarize developers with the SCIFIO API. In particular, the [custom format tutorial](https://github.com/scifio/scifio-tutorials/blob/master/core/src/main/java/io/scif/tutorials/core/T3aCustomFormats.java) should be studied. 
+A [tutorials project](https://github.com/scifio/scifio-tutorials) was created to familiarize developers with the SCIFIO API. In particular, the [custom format tutorial](https://github.com/scifio/scifio-tutorials/blob/621fa144d1347cdc61b20267b0a90547c0b5979c/core/src/main/java/io/scif/tutorials/core/T3aCustomFormats.java) should be studied. 
 
 Any questions about the API use or development can be directed to the SCIFIO mailing list: [scifio@scif.io](mailto: scifio@scif.io).
 
@@ -32,6 +32,8 @@ Cons:
 Bio-Formats is the original java library designed to unify scientific image I/O. It is an excellent library, with a significant established user base. It is currently in use in applications such as Fiji/ImageJ and OMERO.
 
 Formats are represented as [Reader](https://github.com/openmicroscopy/bioformats/blob/v5.0.0/components/formats-api/src/loci/formats/IFormatReader.java) classes, and potentially [Writers](https://github.com/openmicroscopy/bioformats/blob/v5.0.0/components/formats-api/src/loci/formats/IFormatWriter.java) (for open formats). Implicit in every Reader is conversion to the [OME metadata model](https://www.openmicroscopy.org/site/support/ome-model/). To develop a new Bio-Formats reader or writer, a good starting point is the [contribution documentation](http://www.openmicroscopy.org/site/support/contributing/), and the [creating a new reader guide](http://www.openmicroscopy.org/site/support/bio-formats5/developers/reader-guide.html).
+
+Development questions about Bio-Formats can be sent to the [ome-devel@lists.openmicroscopy.org.uk](mailto:ome-devel@lists.openmicroscopy.org.uk) mailing list.
 
 Pros:
 * Stable, well-established API with a large user base.
@@ -62,11 +64,11 @@ Both SCIFIO and Bio-Formats have mechanisms in place to support permissive and c
 
 In SCIFIO, the [core](https://github.com/scifio/scifio) is permissively licensed so that it can be used, unrestricted, in any software that so desires. Because of the plugin mechanism used by SCIFIO, consuming libraries can choose to license themselves as desired (for example, the [SCIFIO-BF-Compat](https://github.com/scifio/scifio-bf-compat) project is copyleft).
 
-Bio-Formats has a similar [permissive core](https://github.com/openmicroscopy/bioformats/tree/develop/components/scifio). Its copyleft component is explicitly the [bio-formats](https://github.com/openmicroscopy/bioformats/tree/develop/components/bio-formats) library.
+Bio-Formats has a similar [permissive core](https://github.com/openmicroscopy/bioformats/tree/v5.0.0/components/formats-api). Its copyleft component is [formats-gpl](https://github.com/openmicroscopy/bioformats/tree/v5.0.0/components/formats-gpl).
 
 ###Permissive
 
-In SCIFIO and Bio-Formats, the [BSD](http://opensource.org/licenses/BSD-3-Clause) licenses are used. This is the license choice if you want to freely contribute your code for the benefit of the community.
+In SCIFIO and Bio-Formats, the [BSD](http://opensource.org/licenses/BSD-2-Clause) licenses are used. This is the license choice if you want to freely contribute your code for the benefit of the community.
 
 ###Copyleft
 
@@ -84,7 +86,7 @@ Bio-Formats has extensive [contribution documentation](http://www.openmicroscopy
 
 For SCIFIO, it just entails [forking the repository](https://github.com/scifio/scifio/fork), making the changes you want, and [submitting a pull request](https://help.github.com/articles/using-pull-requests).
 
-In either case, ensure that the licensing of your new code is stylistically similar to the repository you're contributing to. It is also good to strive to maintain the coding format of the source repository - for example, via the [Eclipse templates](https://github.com/scifio/scifio/tree/master/config) provided in SCIFIO.
+In either case, ensure that the licensing of your new code is stylistically similar to the repository you're contributing to. It is also good to strive to maintain the coding format of the source repository - for example, via the [Eclipse templates](https://github.com/scifio/scifio/tree/scifio-0.9.2/config) provided in SCIFIO.
 
 ###Maintain yourself
 
