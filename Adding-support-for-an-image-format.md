@@ -1,8 +1,12 @@
 Developing support for a new image format can be a significant undertaking. It is also an opportunity to contribute to the imaging community, and can have widespread impact - especially in the context of frameworks like Bio-Formats and SCIFIO which facilitate conversion between formats.
 
-Before developing a new format, there are several core choices that need to be made. This page is designed to explain those decisions, including the pros and cons of each option.
+Before developing a new format, there are several core choices that need to be made. This page is designed to explain the options for these choices:
 
-##Decision: Implementation
+* [Implementation](#implementation)
+* [Licensing](#licensing)
+* [Maintainership](#maintainership)
+
+##<a name="implementation"></a>Decision: Implementation
 
 This is likely the most fundamental decision to make, as it will decide the technical basis for your format, and thus what code you will actually be writing.
 
@@ -50,7 +54,7 @@ Cons:
 * No external standardization. Your format may be driven by convention instead of interfaces, and it may be very hard for any other application to take advantage of your plugin - which can represent a significant opportunity cost.
 * If not backed by robust interfaces, it can be very easy to hack together a format that works, but will be challenging to maintain. It is tempting to avoid paying the time cost to learn a new API, such as SCIFIO or Bio-Formats, but in reality you may just be accruing technical debt (or inflicting that debt upon others) by not structuring your format properly.
 
-##Decision: Licensing
+##<a name="licensing"></a>Decision: Licensing
 
 The question of which license to choose for a format (or any project) is easy to overlook, as it's typically not as exciting as actually coding the project itself. However, it is a critical consideration as it will determine how easy it is to use your software, how it can be distributed, extended, and so on.
 
@@ -70,7 +74,7 @@ If you want to ensure your format can not be used in commercial software, the [G
 
 If you are interested in a dual commercial/open license for your software, GPL is probably the appropriate choice for the open license.
 
-##Decision: Maintainership
+##<a name="maintainership"></a>Decision: Maintainership
 
 Support for a new format is not a one-time deal - it is a commitment to improving software. But that commitment doesn't necessarily have to be the original developer's. Open source projects are open because they believe in, and rely on, the community to support their development over time. Maintaining your own software can be a deeply satisfying experience; but even if you just want to contribute a new format and let someone else maintain it, you have strengthened the imaging community and lightened the load for your fellow developers.
 
