@@ -2,13 +2,11 @@ Developing support for a new image format can be a significant undertaking. It i
 
 Before developing a new format, there are several core choices that need to be made. This page is designed to explain those decisions, including the pros and cons of each option.
 
-Decision: Implementation
-========================
+##Decision: Implementation
 
 This is likely the most fundamental decision to make, as it will decide the technical basis for your format, and thus what code you will actually be writing.
 
-SCIFIO
-------
+###SCIFIO
 
 In SCIFIO, image formats are represented by a single [Format](https://github.com/scifio/scifio/blob/master/scifio/src/main/java/io/scif/Format.java) class, with inner component classes implemented as needed.
 
@@ -25,8 +23,7 @@ Pros:
 Cons:
 * SCIFIO is still in development. The API may be subject to change until a 1.0.0 release, which may lead to a higher maintenance cost than other options.
 
-Bio-Formats
------------
+###Bio-Formats
 
 Bio-Formats is the original java library designed to unify scientific image I/O. It is an excellent library, with a significant established user base. It is currently in use in applications such as Fiji/ImageJ and OMERO.
 
@@ -42,8 +39,7 @@ Cons:
 * Requires extra code to register Readers/Writers. Discovery is handled by configuration files. Runtime configuration requires additional static manipulation.
 * Narrower scope. While its implementation ties Bio-Formats to the OME-XMl model, its branding is geared towards microscopy/life sciences. Furthermore, Bio-Formats is designed in lockstep with [OMERO](http://www.openmicroscopy.org/site/products/omero) and thus it may not be the correct choice for developers looking to integrate their formats to a wide variety of products. 
 
-Application-specific
---------------------
+###Application-specific
 
 Often, the motivation for creating a new imaging format is driven by use in a specific application (for example, [ImageJ](http://imagej.nih.gov/ij/)). If these applications have [their own plugin frameworks](http://fiji.sc/Introduction_into_Developing_Plugins), it can be relatively simple to put together a plugin that adds support for your imaging format.
 
@@ -54,8 +50,7 @@ Cons:
 * No external standardization. Your format may be driven by convention instead of interfaces, and it may be very hard for any other application to take advantage of your plugin - which can represent a significant opportunity cost.
 * If not backed by robust interfaces, it can be very easy to hack together a format that works, but will be challenging to maintain. It is tempting to avoid paying the time cost to learn a new API, such as SCIFIO or Bio-Formats, but in reality you may just be accruing technical debt (or inflicting that debt upon others) by not structuring your format properly.
 
-Decision: Licensing
-===================
+##Decision: Licensing
 
 The question of which license to choose for a format (or any project) is easy to overlook, as it's typically not as exciting as actually coding the project itself. However, it is a critical consideration as it will determine how easy it is to use your software, how it can be distributed, extended, and so on.
 
@@ -65,25 +60,21 @@ In SCIFIO, the [core](https://github.com/scifio/scifio) is permissively licensed
 
 Bio-Formats has a similar [permissive core](https://github.com/openmicroscopy/bioformats/tree/develop/components/scifio). Its copyleft component is explicitly the [bio-formats](https://github.com/openmicroscopy/bioformats/tree/develop/components/bio-formats) library.
 
-Permissive
-----------
+###Permissive
 
 In SCIFIO and Bio-Formats, the (BSD)[http://opensource.org/licenses/BSD-3-Clause] licenses are used. This is the license choice if you want to freely contribute your code for the benefit of the community.
 
-Copyleft
---------
+###Copyleft
 
 If you want to ensure your format can not be used in commercial software, the [GPL](https://www.gnu.org/copyleft/gpl.html) license spawned the "copyleft" concept. Essentially, GPL is purely open source, and only other GPL projects can use a GPL library.
 
 If you are interested in a dual commercial/open license for your software, GPL is probably the appropriate choice for the open license.
 
-Decision: Maintainership
-========================
+##Decision: Maintainership
 
 Support for a new format is not a one-time deal - it is a commitment to improving software. But that commitment doesn't necessarily have to be the original developer's. Open source projects are open because they believe in, and rely on, the community to support their development over time. Maintaining your own software can be a deeply satisfying experience; but even if you just want to contribute a new format and let someone else maintain it, you have strengthened the imaging community and lightened the load for your fellow developers.
 
-Contribute upstream
--------------------
+###Contribute upstream
 
 Bio-Formats has extensive [contribution documentation](http://www.openmicroscopy.org/site/support/contributing/).
 
@@ -91,8 +82,7 @@ For SCIFIO, it just entails [forking the repository](https://github.com/scifio/s
 
 In either case, ensure that the licensing of your new code matches that of the repository your contributing. It is also good to strive to maintain the coding format of the source repository - for example, via the [Eclipse templates](https://github.com/scifio/scifio/tree/master/config) provided in SCIFIO.
 
-Maintain yourself
------------------
+###Maintain yourself
 
 The primary question you need to answer if you plan on maintaining your own plugin is "how are users going to get my code?"
 
