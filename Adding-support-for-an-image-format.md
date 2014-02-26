@@ -1,4 +1,4 @@
-Developing support for a new image format can be a significant undertaking. It is also an opportunity to contribute to the imaging community, and can have widespread impact - especially in the context of frameworks like Bio-Formats and SCIFIO which facilitate conversion between formats.
+Developing support for a new image format can be a significant undertaking. It is also an opportunity to contribute to the imaging community, and can have widespread impact - especially in the context of frameworks like Bio-Formats and SCIFIO facilitating conversion between formats.
 
 Before developing a new format, there are several core choices that need to be made. This page is designed to explain the options for these choices:
 
@@ -84,7 +84,7 @@ Bio-Formats has extensive [contribution documentation](http://www.openmicroscopy
 
 For SCIFIO, it just entails [forking the repository](https://github.com/scifio/scifio/fork), making the changes you want, and [submitting a pull request](https://help.github.com/articles/using-pull-requests).
 
-In either case, ensure that the licensing of your new code matches that of the repository your contributing. It is also good to strive to maintain the coding format of the source repository - for example, via the [Eclipse templates](https://github.com/scifio/scifio/tree/master/config) provided in SCIFIO.
+In either case, ensure that the licensing of your new code matches that of the repository you're contributing. It is also good to strive to maintain the coding format of the source repository - for example, via the [Eclipse templates](https://github.com/scifio/scifio/tree/master/config) provided in SCIFIO.
 
 ###Maintain yourself
 
