@@ -1,0 +1,1 @@
+A Reader takes in an appropriate format-specific Metadata object and uses it to interpret the raw pixels of the original image. The final output is a set of byte arrays, which can be interpreted by a Writer and/or the parent software.
