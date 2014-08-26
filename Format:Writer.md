@@ -1,0 +1,1 @@
+Writers will likely be very similar to their current form in Bio-Formats. Each Writer will take a [[Metadata|Format:Metadata]] object (often, but not necessarily, format-agnostic) and byte array as input, and write to a random access output stream (e.g., a file on disk).
