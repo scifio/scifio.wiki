@@ -8,6 +8,8 @@ The SCIFIO core is licensed according to a permissive Simplified BSD license, so
 
 Lastly, SCIFIO and Bio-Formats are part of the [SciJava](http://scijava.org/) initiative to define a coherent software stack for scientific imaging in Java.
 
+**Please note:** [older versions of Bio-Formats](http://downloads.openmicroscopy.org/bio-formats/4.4.10/) may include a `scifio.jar`. This _is not_ the same product - but a historical artifact that has been corrected in more recent versions of Bio-Formats.
+
 ## Why is your software written in Java? Isn't Java too slow?
 
 See the [Why Java?](http://loci.wisc.edu/faq/why-java) and [Isn't Java too slow?](http://loci.wisc.edu/faq/isnt-java-too-slow) FAQ entries on the LOCI web site.
