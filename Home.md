@@ -1,4 +1,4 @@
-Welcome to the scifio wiki!
+Welcome to the SCIFIO wiki!
 
 ## What is a file format plugin?
 
