@@ -6,7 +6,7 @@ A SCIFIO file format plugin is a [SciJava](https://github.com/scijava/scijava-co
 
 ## Where are the javadocs?
 
-See https://javadoc.imagej.net/SCIFIO/
+See https://javadoc.scijava.org/SCIFIO/
 
 ## Where are the tutorials?
 
