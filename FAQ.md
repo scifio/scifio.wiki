@@ -4,11 +4,11 @@ SCIFIO is a project to generalize the [Bio-Formats](http://www.openmicroscopy.or
 
 SCIFIO and Bio-Formats can interoperate now via the [scifio-bf-compat](https://github.com/scifio/scifio-bf-compat) glue layer. We are in the midst of a lengthy transition period, during which this is the mechanism by which the many Bio-Formats file format readers can be plugged in to SCIFIO, and [soon vice versa](https://github.com/scifio/scifio-bf-compat/issues/4). Once SCIFIO has emerged from beta status, we will work with the Bio-Formats developers to decide on the next steps for Bio-Formats to best harness the many improvements provided by the SCIFIO library.
 
-The SCIFIO core is licensed according to a permissive Simplified BSD license, so that any software can include it and automatically gain access to all file format plugins available on the classpath. The SCIFIO core only provides support for open file formats. Conversely, the Bio-Formats project provides readers for proprietary file formats, and is licensed under the "copyleft" GNU Public License. For details on Bio-Formats licensing, see the [OME licensing page](http://www.openmicroscopy.org/site/about/licensing-attribution).
+The SCIFIO core is licensed according to a permissive Simplified BSD license, so that any software can include it and automatically gain access to all file format plugins available on the classpath. The SCIFIO core only provides support for open file formats. Conversely, the Bio-Formats project provides readers for proprietary file formats, and is licensed under the "copyleft" GNU Public License. For details on Bio-Formats licensing, see the [OME licensing page](https://www.openmicroscopy.org/licensing/).
 
-Lastly, SCIFIO and Bio-Formats are part of the [SciJava](http://scijava.org/) initiative to define a coherent software stack for scientific imaging in Java.
+Lastly, SCIFIO and Bio-Formats are part of the [SciJava](https://scijava.org/) initiative to define a coherent software stack for scientific imaging in Java.
 
-**Please note:** [older versions of Bio-Formats](http://downloads.openmicroscopy.org/bio-formats/4.4.10/) may include a `scifio.jar`. This _is not_ the same product - but a historical artifact that has been corrected in more recent versions of Bio-Formats.
+**Please note:** [older versions of Bio-Formats](https://downloads.openmicroscopy.org/bio-formats/4.4.10/) may include a `scifio.jar`. This _is not_ the same product—but a historical artifact that has been corrected in more recent versions of Bio-Formats.
 
 ## Why is your software written in Java? Isn't Java too slow?
 
@@ -16,9 +16,9 @@ See the [Why Java?](http://loci.wisc.edu/faq/why-java) and [Isn't Java too slow?
 
 ## Are there tutorials available for SCIFIO?
 
-Why [yes there are](https://github.com/scifio/scifio-tutorials)! Please use the [Image.sc Forum](https://forum.image.sc/tag/scifio) with the `scifio` tag if you have any requests or questions.
+[Yes there are](https://github.com/scifio/scifio-tutorials)! Please use the [Image.sc Forum](https://forum.image.sc/tag/scifio) with the `scifio` tag if you have any requests or questions.
 
-## What is the image IO workflow in SCIFIO?
+## What is the image I/O workflow in SCIFIO?
 
 SCIFIO contains a set of components, each performing a specific task in the image IO process. Convenience methods are provided to abstract this workflow, but the individual components can also be invoked manually. See the [tutorials](https://github.com/scifio/scifio-tutorials) and [javadocs](http://jenkins.imagej.net/job/SCIFIO-javadoc/javadoc/).
 
