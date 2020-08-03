@@ -16,7 +16,7 @@ See the [Why Java?](http://loci.wisc.edu/faq/why-java) and [Isn't Java too slow?
 
 ## Are there tutorials available for SCIFIO?
 
-Why [yes there are](https://github.com/scifio/scifio-tutorials)! Please contact the [SCIFIO mailing list](http://scif.io/mailman/listinfo/scifio) if you have any requests or questions.
+Why [yes there are](https://github.com/scifio/scifio-tutorials)! Please use the [Image.sc Forum](https://forum.image.sc/tag/scifio) with the `scifio` tag if you have any requests or questions.
 
 ## What is the image IO workflow in SCIFIO?
 
